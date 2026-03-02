@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Frontend Mentor | Tip calculator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+  <main id="card">
+    <div id="left-card">
+      <div id="bill">
+        Bill
+        <input type="number" name="bill-input" id="bill-input" placeholder="$">
+      </div>
+      <span id="select-tip-text">Select Tip %</span>
+      <div id="select-tip">
+      <button>5%</button>
+      <button>10%</button>
+      <button>15%</button>
+      <button>25%</button>
+      <button>50%</button>
+      <button>Custom</button>
+</div>
+<div id="number-people">
+      Number of People
+      <input type="number" name="number-people-input" id="number-people-input">
+      </div>
+    </div>
+
+    <div id="right-card">
+      <div id="tip-amount">
+        <div class="person-div">
+      <span class="right-card-text">Tip Amount</span>
+      <span class="person">/ person</span>
+        </div>
+      <span id="tip-amount-per-person" class="calculated-amounts"></span>
+  </div>
+  <div id="total-person-container" >
+    <div class="person-div">
+  <span class="right-card-text">Total</span>
+  <span class="person">/ person</span>
+  </div>
+  <span id="total-person" class="calculated-amounts">
+  </span>
+  </div>
+      <button onclick="reset()">Reset</button>
+    </div>
+  </main>
+
+</body>
+<script src="js/script.js"></script>
+</html>

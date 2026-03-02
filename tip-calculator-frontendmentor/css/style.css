@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: hsl(185, 41%, 84%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#card {
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    padding: 40px;
+    max-width: 900px;
+    width: 100%;
+    gap: 40px;
+}
+
+#left-card {
+    flex: 1;
+}
+
+#bill,
+#number-people {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+    color: hsl(186, 14%, 43%);
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: hsl(189, 41%, 97%);
+    font-size: 24px;
+    text-align: right;
+    outline: none;
+}
+
+input:focus {
+    border: 2px solid hsl(172, 67%, 45%);
+}
+
+#select-tip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+    margin-top: 5px;
+}
+
+#select-tip button {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background-color: hsl(183, 100%, 15%);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#select-tip button:hover {
+    background-color: hsl(172, 67%, 45%);
+    color: hsl(183, 100%, 15%);
+}
+
+.selected {
+    background-color: hsl(172, 67%, 45%);
+    color: hsl(183, 100%, 15%);
+}
+
+#right-card {
+    flex: 1;
+    background-color: hsl(183, 100%, 15%);
+    padding: 40px 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+#tip-amount,
+#total-person-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.right-card-text {
+    color: white;
+    font-size: 14px;
+}
+
+.calculated-amounts {
+    color: hsl(172, 67%, 45%);
+    font-size: 32px;
+    font-weight: bold;
+}
+
+#right-card button {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: hsl(172, 67%, 45%);
+    color: hsl(183, 100%, 15%);
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#right-card button:hover {
+    opacity: 0.8;
+}
+
+.person-div{
+    display: flex;
+    flex-direction: column;
+}
+
+.person{
+    color: hsl(184, 14%, 56%);
+}
